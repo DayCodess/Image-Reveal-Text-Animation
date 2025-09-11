@@ -1,0 +1,21 @@
+ body {
+        background-color: black !important;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #000000;
+      margin: 0;
+      color: white;
+    }
+    
+    h1{
+        font-size: 120px;
+        font-weight: bold;
+        text-transform: uppercase;
+        background: url("image.png")no-repeat center center;
+        background-size: cover;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    
